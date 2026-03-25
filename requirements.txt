@@ -1,0 +1,34 @@
+google-genai
+python-dotenv
+groq
+openai
+# for data extract from PDF
+requests
+pymupdf
+
+
+pandas
+openpyxl
+feedparser
+
+
+
+# summary
+
+torch
+torchvision
+transformers
+
+
+##
+langchain-huggingface
+langchain-community
+sentence-transformers
+faiss-cpu
+
+streamlit
+
+neo4j
+
+pyvis
+openpyxl
